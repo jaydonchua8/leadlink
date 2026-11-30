@@ -1,0 +1,62 @@
+{
+ "people_per_seed": 4000,
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "records": 37845,
+ "true_pairs": 26848,
+ "methods": {
+  "exact email": {
+   "precision": 0.82115,
+   "recall": 0.4508,
+   "wrong_pairs": 2636,
+   "mixed_clusters": 351
+  },
+  "email or phone": {
+   "precision": 0.04185,
+   "recall": 0.634,
+   "wrong_pairs": 389685,
+   "mixed_clusters": 1277
+  },
+  "pair score >= 0.60 only": {
+   "precision": 0.99668,
+   "recall": 0.6699,
+   "wrong_pairs": 60,
+   "mixed_clusters": 27
+  },
+  "pair score >= 0.50 only": {
+   "precision": 0.98667,
+   "recall": 0.855,
+   "wrong_pairs": 310,
+   "mixed_clusters": 80
+  },
+  "leadlink, strong links only": {
+   "precision": 0.99703,
+   "recall": 0.663,
+   "wrong_pairs": 53,
+   "mixed_clusters": 26
+  },
+  "leadlink, no numbered mailbox rule": {
+   "precision": 0.99374,
+   "recall": 0.8454,
+   "wrong_pairs": 143,
+   "mixed_clusters": 56
+  },
+  "leadlink": {
+   "precision": 0.99523,
+   "recall": 0.8313,
+   "wrong_pairs": 107,
+   "mixed_clusters": 45
+  }
+ },
+ "speed": {
+  "records": 47503,
+  "seconds": 8.48,
+  "records_per_s": 5604,
+  "skipped_blocks": 2
+ }
+}
